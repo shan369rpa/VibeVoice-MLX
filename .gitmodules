@@ -1,0 +1,12 @@
+[submodule "F5-TTS-Vietnamese"]
+	path = F5-TTS-Vietnamese
+	url = https://github.com/nguyenthienhy/F5-TTS-Vietnamese.git
+[submodule "GPT-SoVITS"]
+	path = GPT-SoVITS
+	url = https://github.com/RVC-Boss/GPT-SoVITS.git
+[submodule "VibeVoice-community"]
+	path = VibeVoice-community
+	url = https://github.com/vibevoice-community/VibeVoice.git
+[submodule "VieNeu-TTS"]
+	path = VieNeu-TTS
+	url = https://github.com/pnnbao97/VieNeu-TTS.git

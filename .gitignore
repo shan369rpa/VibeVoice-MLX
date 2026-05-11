@@ -143,7 +143,12 @@ runs
 /examples/rag/sweep
 
 # data
-/data
+/data_raw
+# research folders (tracked)
+!research/
+!data/
+!samples/
+!tools/
 serialization_dir
 
 # emacs
