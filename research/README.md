@@ -26,6 +26,26 @@
 
 ---
 
+## 🗂️ Nguồn Dữ liệu & Codebase
+
+| Repo | Vai trò | Mô tả |
+|---|---|---|
+| [VibeVoice-community](../VibeVoice-community/) | 📦 Dataset + Codebase gốc | Community fork bảo tồn toàn bộ codebase VibeVoice sau khi Microsoft gỡ bỏ (xem bối cảnh bên dưới) |
+
+> **📌 Bối cảnh — Tại sao dùng community fork thay vì repo Microsoft gốc?**
+>
+> - **2025-08-26:** Microsoft open-source VibeVoice bao gồm model **1.5B và 7B** cho phép tổng hợp giọng nói đến 90 phút với tối đa 4 người nói.
+> - **2025-09-04:** Microsoft **xóa toàn bộ code TTS** khỏi repo chính thức do phát hiện nhiều trường hợp sử dụng sai mục đích (deepfake, impersonation, disinformation). Repo chính thức hiện chỉ còn shell rỗng.
+> - **2025-09-04:** Cộng đồng tạo fork [`vibevoice-community/VibeVoice`](https://github.com/vibevoice-community/VibeVoice) để bảo tồn codebase MIT-licensed, bổ sung thêm **unofficial fine-tuning/training code** mà Microsoft chưa từng phát hành.
+> - **Weights model** (`VibeVoice-1.5B`, `VibeVoice-7B`) vẫn còn trên HuggingFace vì không thể "thu hồi" khi đã open-source.
+>
+> Dự án này sử dụng `vibevoice-community/VibeVoice` làm nền tảng codebase và dataset — đặc biệt là bộ demo voices (`demo/voices/`) chứa giọng mẫu của Sư Ông Thích Nhất Hạnh.
+>
+> Dataset gốc nằm tại `VibeVoice-community/thich_nhat_hanh_dataset/dataset.jsonl`.  
+> Sau khi lọc (≥5s, ≥4 từ) còn lại **241 segments** dùng để huấn luyện — xem chi tiết tại [`data/README.md`](../data/README.md).
+
+---
+
 ## 📁 Cấu trúc Repository
 
 ```
