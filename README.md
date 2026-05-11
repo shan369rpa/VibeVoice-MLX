@@ -1,6 +1,7 @@
 <div align="center">
 
 ## 🎙️ VibeVoice: Open-Source Frontier Voice AI
+### 🚀 Optimized for high-end Apple Silicon (Tested on M2 Ultra 192GB)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue?logo=githubpages)](https://microsoft.github.io/VibeVoice)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Collection-orange?logo=huggingface)](https://huggingface.co/collections/microsoft/vibevoice-68a2ef24a875c44be47b034f)
 [![TTS Report](https://img.shields.io/badge/TTS-Report-red?logo=arxiv)](https://openreview.net/pdf?id=FihSkzyxdv)
