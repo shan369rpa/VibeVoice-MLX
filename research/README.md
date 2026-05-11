@@ -41,8 +41,25 @@
 >
 > Dự án này sử dụng `vibevoice-community/VibeVoice` làm nền tảng codebase và dataset — đặc biệt là bộ demo voices (`demo/voices/`) chứa giọng mẫu của Sư Ông Thích Nhất Hạnh.
 >
-> Dataset gốc nằm tại `VibeVoice-community/thich_nhat_hanh_dataset/dataset.jsonl`.  
-> Sau khi lọc (≥5s, ≥4 từ) còn lại **241 segments** dùng để huấn luyện — xem chi tiết tại [`data/README.md`](../data/README.md).
+> **📦 Lưu trữ Dữ liệu Lớn (External Storage)**
+> 
+> Để giữ repo Git gọn nhẹ, bộ Dataset thô và toàn bộ Audio Outputs (dung lượng cao) được tách ra lưu trữ độc lập tại thư mục song song:  
+> 📍 `~/Documents/GitHub/VibeVoice_Storage/`
+>
+> | Danh mục | Path trên máy local | Mô tả |
+> |---|---|---|
+> | **Dataset thô** | `VibeVoice_Storage/thich_nhat_hanh_dataset/` | 256 Audio segments gốc từ Community |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh/` | Output voice cloning version 1 |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh_7b/` | Output dùng Model 7B nguyên bản |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh_7b_lora/` | Thử nghiệm 7B với LoRA adapter |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh_cfg3/` | Kết quả tune CFG scale = 3 |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh_v2/` | Output cải tiến version 2 |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh_v2_lora/` | V2 kết hợp adapter lora |
+> | **Gen Output** | `VibeVoice_Storage/outputs_tnh_v2_lora_noprefill/` | V2 + LoRA không dùng prefill logic |
+>
+> ⚠️ Lưu ý: Chỉ copy sample audio chọn lọc (.wav dung lượng nhỏ) vào thư mục `/samples/` trong repo này để trình bày kết quả so sánh. Không commit toàn bộ Folder raw data.
+>
+> Sau khi lọc (≥5s, ≥4 từ) từ source dataset thô, còn lại **241 segments** cốt lõi được lưu track dưới Git tại file [`data/thichnhathanh.list`](../data/thichnhathanh.list) — xem chi tiết tại [`data/README.md`](../data/README.md).
 
 ---
 
